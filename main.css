@@ -1,0 +1,29 @@
+div{
+    justify-content: center;
+    display: flex;
+    background-color: rgb(150, 73, 86);
+    border-radius: 50px;
+    border: palevioletred;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    position: relative;
+    top: 240px;
+}
+
+body{
+    background-color: palevioletred;
+}
+
+input{
+    background-color: crimson;
+    color: black;
+}
+
+button{
+    background-color: crimson;
+    color: black;
+}
+
+button:hover{
+    color: purple;
+}
